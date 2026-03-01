@@ -1,0 +1,85 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Background Gradient (Dark Blue) -->
+    <path
+        android:pathData="M0,0 h108 v108 h-108 z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:centerX="54"
+                android:centerY="54"
+                android:gradientRadius="70"
+                android:type="radial">
+                <item android:offset="0.0" android:color="#1A237E" />
+                <item android:offset="1.0" android:color="#0D47A1" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Chassis (White with Shadow) -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M25,45 L83,45 L83,85 L75,85 L75,95 L33,95 L33,85 L25,85 Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M27,47 L81,47 L81,83 L73,83 L73,93 L35,93 L35,83 L27,83 Z" />
+
+    <!-- Wheels (Textured Black) -->
+    <path
+        android:fillColor="#212121"
+        android:pathData="M15,50 Q10,50 10,55 L10,80 Q10,85 15,85 L25,85 L25,50 Z" />
+    <path
+        android:fillColor="#212121"
+        android:pathData="M83,50 L93,50 Q98,50 98,55 L98,80 Q98,85 93,85 L83,85 Z" />
+
+    <!-- Wheel Details (Treads) -->
+    <path
+        android:strokeColor="#333333"
+        android:strokeWidth="1"
+        android:pathData="M10,58 h15 M10,65 h15 M10,72 h15 M10,79 h15 M83,58 h15 M83,65 h15 M83,72 h15 M83,79 h15" />
+
+    <!-- Main Controller (ESP32 stack) -->
+    <path
+        android:fillColor="#121212"
+        android:pathData="M35,55 h38 v25 h-38 z" />
+    <path
+        android:fillColor="#37474F"
+        android:pathData="M37,57 h34 v21 h-34 z" />
+
+    <!-- Components & Connectors -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M40,58 h12 v8 h-12 z" /> <!-- Red Module -->
+    <path
+        android:fillColor="#BDBDBD"
+        android:pathData="M55,60 h10 v15 h-10 z" /> <!-- Metallic part -->
+
+    <!-- Wiring (Vibrant Blue & Red) -->
+    <path
+        android:strokeColor="#2196F3"
+        android:strokeWidth="2"
+        android:pathData="M45,80 Q45,90 47,93 M50,80 Q50,90 52,93 M55,80 Q55,90 57,93 M60,80 Q60,90 62,93" />
+    <path
+        android:strokeColor="#F44336"
+        android:strokeWidth="1.5"
+        android:pathData="M35,50 Q30,50 35,55 M40,50 Q35,50 40,55" />
+
+    <!-- Front Sensors (The "Eyes") -->
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M42,90 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#1A237E"
+        android:pathData="M56,90 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,88 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M59,88 a2,2 0 1,0 4,0 a2,2 0 1,0 -4,0" />
+
+</vector>

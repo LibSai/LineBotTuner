@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">LineBotTuner</string>
+    <string name="connect_to_linebot">Connect to LineBot</string>
+    <string name="connected_disconnect">Connected (Disconnect)</string>
+    <string name="start_bot">Start Bot</string>
+    <string name="stop_bot">Stop Bot</string>
+    <string name="kp_label">Kp: %1$.1f</string>
+    <string name="ki_label">Ki: %1$.1f</string>
+    <string name="kd_label">Kd: %1$.1f</string>
+    <string name="ready">Ready</string>
+    <string name="calibrate">Calibrate</string>
+    <string name="kp_reading">Kp: Reading...</string>
+    <string name="ki_reading">Ki: Reading...</string>
+    <string name="kd_reading">Kd: Reading...</string>
+    <string name="minus">-</string>
+    <string name="plus">+</string>
+    <string name="safe_mode">Safe Mode</string>
+    <string name="turbo">Turbo</string>
+    <string name="spin_180">180 Spin</string>
+    <string name="open_rc_joystick">OPEN RC JOYSTICK</string>
+    <string name="open_sensor_terminal">OPEN SENSOR TERMINAL</string>
+    <string name="close_terminal">Close Terminal</string>
+    <string name="awaiting_data">Awaiting Data...\n</string>
+    <string name="rc_mode_activated">RC MODE ACTIVATED</string>
+    <string name="drag_inside_box_to_drive">Drag Inside Box to Drive</string>
+    <string name="close_rc_stop_motors">CLOSE RC &amp; STOP MOTORS</string>
+</resources>
